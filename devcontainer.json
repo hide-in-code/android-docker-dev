@@ -1,0 +1,17 @@
+{
+  "name": "Cordova",
+  "image": "cordova-dev",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.vscode-typescript-next",
+        "msjsdiag.debugger-for-chrome",
+        "apache.cordova-tools"
+      ]
+    }
+  },
+  "settings": {
+    "terminal.integrated.defaultProfile.linux": "bash"
+  },
+  "workspaceFolder": "/workspaces"
+}
